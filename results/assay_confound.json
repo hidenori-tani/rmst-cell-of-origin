@@ -1,0 +1,118 @@
+{
+  "min_cells_stratum": 500,
+  "genes": {
+    "RMST": "ENSG00000255794",
+    "MALAT1": "ENSG00000251562",
+    "NEAT1": "ENSG00000245532"
+  },
+  "tissues": {
+    "liver": {
+      "n_assays": 10,
+      "n_assays_ge_min": 9,
+      "rmst_det_by_assay": {
+        "10x 3' v3": 0.00055,
+        "10x 3' v2": 0.0011,
+        "10x 5' v1": 0.0,
+        "sci-RNA-seq3": 0.00157,
+        "10x 5' v2": 1e-05,
+        "BD Rhapsody Whole Transcriptome Analysis": 0.0,
+        "microwell-seq": 0.0,
+        "CEL-seq2": 0.00458,
+        "Smart-seq2": 0.00503
+      },
+      "rmst_det_min": 0.0,
+      "rmst_det_max": 0.00503,
+      "malat1_det_by_assay": {
+        "10x 3' v3": 0.8621,
+        "10x 3' v2": 0.9008,
+        "10x 5' v1": 0.9734,
+        "sci-RNA-seq3": 0.7939,
+        "10x 5' v2": 0.9793,
+        "BD Rhapsody Whole Transcriptome Analysis": 0.9905,
+        "microwell-seq": 0.0,
+        "CEL-seq2": 0.8537,
+        "Smart-seq2": 0.9774
+      },
+      "key_lineage": "epithelial/parenchymal",
+      "key_lineage_rmst_det_by_assay": {
+        "10x 3' v2": 0.02127,
+        "10x 3' v3": 0.00633,
+        "10x 5' v2": 0.0,
+        "BD Rhapsody Whole Transcriptome Analysis": 0.0,
+        "CEL-seq2": 0.01695,
+        "microwell-seq": 0.0,
+        "sci-RNA-seq3": 0.00113
+      }
+    },
+    "heart": {
+      "n_assays": 8,
+      "n_assays_ge_min": 8,
+      "rmst_det_by_assay": {
+        "10x 3' v3": 0.03497,
+        "10x 3' v2": 0.0,
+        "10x multiome": 0.0,
+        "10x 5' v1": 0.0,
+        "sci-RNA-seq3": 0.00277,
+        "microwell-seq": 0.00046,
+        "modified STRT-seq": 0.0,
+        "Smart-seq2": 0.02769
+      },
+      "rmst_det_min": 0.0,
+      "rmst_det_max": 0.03497,
+      "malat1_det_by_assay": {
+        "10x 3' v3": 0.9981,
+        "10x 3' v2": 0.9951,
+        "10x multiome": 0.9954,
+        "10x 5' v1": 0.9998,
+        "sci-RNA-seq3": 0.675,
+        "microwell-seq": 0.0,
+        "modified STRT-seq": 1.0,
+        "Smart-seq2": 0.8062
+      },
+      "key_lineage": "fibroblast/mesenchymal",
+      "key_lineage_rmst_det_by_assay": {
+        "10x 3' v2": 0.0,
+        "10x 3' v3": 0.10742,
+        "10x 5' v1": 0.0,
+        "10x multiome": 0.0,
+        "microwell-seq": 0.0,
+        "sci-RNA-seq3": 0.00295
+      }
+    },
+    "kidney": {
+      "n_assays": 9,
+      "n_assays_ge_min": 8,
+      "rmst_det_by_assay": {
+        "10x 3' v3": 0.12629,
+        "10x 5' transcription profiling": 0.0,
+        "sci-RNA-seq3": 0.04184,
+        "10x 3' v2": 9e-05,
+        "10x 5' v2": 0.0,
+        "10x multiome": 0.1814,
+        "microwell-seq": 0.00178,
+        "10x 5' v1": 0.04746
+      },
+      "rmst_det_min": 0.0,
+      "rmst_det_max": 0.1814,
+      "malat1_det_by_assay": {
+        "10x 3' v3": 0.929,
+        "10x 5' transcription profiling": 0.9784,
+        "sci-RNA-seq3": 0.8456,
+        "10x 3' v2": 0.8805,
+        "10x 5' v2": 0.0,
+        "10x multiome": 0.9998,
+        "microwell-seq": 0.0,
+        "10x 5' v1": 0.9549
+      },
+      "key_lineage": "epithelial/parenchymal",
+      "key_lineage_rmst_det_by_assay": {
+        "10x 3' v2": 0.0,
+        "10x 3' v3": 0.17642,
+        "10x 5' transcription profiling": 0.0,
+        "10x 5' v1": 0.0654,
+        "10x multiome": 0.28341,
+        "microwell-seq": 0.00249
+      }
+    }
+  }
+}

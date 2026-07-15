@@ -1,0 +1,19 @@
+name: rmst-coo
+# Reproducible target environment. NOTE: cellxgene-census / tiledbsoma require
+# Python >=3.10,<3.13 (no Python 3.13 wheels as of 2026-06). Use Python 3.12.
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.12
+  - pandas
+  - numpy
+  - scipy
+  - statsmodels
+  - scanpy
+  - anndata
+  - matplotlib
+  - seaborn
+  - pyarrow
+  - pytest
+  - pip
+  - pip:
+      - cellxgene-census

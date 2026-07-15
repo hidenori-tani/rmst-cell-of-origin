@@ -1,0 +1,88 @@
+{
+  "panel_size": 10,
+  "n_tissues": 5,
+  "tissues": [
+    "liver",
+    "heart",
+    "kidney",
+    "skin",
+    "vasculature"
+  ],
+  "per_gene": {
+    "RMST": {
+      "class": "lncRNA",
+      "spearman_bulk_vs_sc": 0.9999999999999999,
+      "bulk_top_tissue": "kidney",
+      "sc_top_tissue": "kidney",
+      "top_tissue_concordant": true
+    },
+    "KCNQ1OT1": {
+      "class": "lncRNA",
+      "spearman_bulk_vs_sc": -0.19999999999999998,
+      "bulk_top_tissue": "kidney",
+      "sc_top_tissue": "liver",
+      "top_tissue_concordant": false
+    },
+    "MEG3": {
+      "class": "lncRNA",
+      "spearman_bulk_vs_sc": 0.0,
+      "bulk_top_tissue": "vasculature",
+      "sc_top_tissue": "skin",
+      "top_tissue_concordant": false
+    },
+    "XIST": {
+      "class": "lncRNA",
+      "spearman_bulk_vs_sc": -0.49999999999999994,
+      "bulk_top_tissue": "vasculature",
+      "sc_top_tissue": "liver",
+      "top_tissue_concordant": false
+    },
+    "H19": {
+      "class": "lncRNA",
+      "spearman_bulk_vs_sc": 0.7,
+      "bulk_top_tissue": "heart",
+      "sc_top_tissue": "kidney",
+      "top_tissue_concordant": false
+    },
+    "ALB": {
+      "class": "hepatocyte-marker",
+      "spearman_bulk_vs_sc": 0.6,
+      "bulk_top_tissue": "liver",
+      "sc_top_tissue": "liver",
+      "top_tissue_concordant": true
+    },
+    "PECAM1": {
+      "class": "endothelial-marker",
+      "spearman_bulk_vs_sc": 0.09999999999999999,
+      "bulk_top_tissue": "vasculature",
+      "sc_top_tissue": "vasculature",
+      "top_tissue_concordant": true
+    },
+    "EPCAM": {
+      "class": "epithelial-marker",
+      "spearman_bulk_vs_sc": 0.7999999999999999,
+      "bulk_top_tissue": "kidney",
+      "sc_top_tissue": "kidney",
+      "top_tissue_concordant": true
+    },
+    "COL1A1": {
+      "class": "fibroblast-marker",
+      "spearman_bulk_vs_sc": 0.8999999999999998,
+      "bulk_top_tissue": "vasculature",
+      "sc_top_tissue": "skin",
+      "top_tissue_concordant": false
+    },
+    "RBFOX3": {
+      "class": "neuron-marker",
+      "spearman_bulk_vs_sc": -0.8999999999999998,
+      "bulk_top_tissue": "vasculature",
+      "sc_top_tissue": "heart",
+      "top_tissue_concordant": false
+    }
+  },
+  "median_spearman": 0.35,
+  "rmst_spearman": 0.9999999999999999,
+  "rmst_rank_among_genes_low_to_high": 9,
+  "n_genes_bulk_top_ne_sc_top": 6,
+  "frac_genes_top_discordant": 0.6
+}

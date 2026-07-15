@@ -1,0 +1,8 @@
+tissue	n_cell_types	n_cells_surveyed	n_RMST_pos	n_RMST_neg	overall_det_rate	n_lineages_with_detection	dominant_lineage_by_RMSTpos
+brain	206	28967109	4984616	23982493	0.172078	6	neural
+lung	262	6167731	45801	6121930	0.007426	6	epithelial/parenchymal
+heart	84	3104821	71681	3033140	0.023087	6	fibroblast/mesenchymal
+liver	171	1625338	1128	1624210	0.000694	6	epithelial/parenchymal
+kidney	162	1463942	107193	1356749	0.073222	6	epithelial/parenchymal
+skin of body	144	844129	85	844044	0.000101	5	immune
+vasculature	52	374949	293	374656	0.000781	4	fibroblast/mesenchymal

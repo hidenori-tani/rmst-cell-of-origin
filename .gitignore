@@ -1,0 +1,9 @@
+.venv/
+.venv312/
+data/raw/
+**/__pycache__/
+*.pyc
+results/*.h5ad
+results/*.parquet
+.ipynb_checkpoints/
+.pytest_cache/

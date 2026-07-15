@@ -1,0 +1,585 @@
+{
+  "brain": {
+    "det_cell_suspension": 0.1742,
+    "det_nucleus_suspension": 0.1715,
+    "max_neural_subtype_det": 0.7407,
+    "n_cell_suspension": 5928920,
+    "n_nucleus_suspension": 23038189,
+    "neural_det": 0.183,
+    "neural_lineage_det": 0.183,
+    "neuron_det": 0.3532,
+    "overall_det": 0.1721,
+    "top_celltypes": [
+      {
+        "cell_type": "dopaminergic neuron",
+        "det_rate": 0.7407,
+        "n_pos": 17807
+      },
+      {
+        "cell_type": "L6b glutamatergic neuron of the primary motor cortex",
+        "det_rate": 0.5774,
+        "n_pos": 24054
+      },
+      {
+        "cell_type": "L6b glutamatergic cortical neuron",
+        "det_rate": 0.5442,
+        "n_pos": 46783
+      },
+      {
+        "cell_type": "near-projecting glutamatergic cortical neuron",
+        "det_rate": 0.5015,
+        "n_pos": 30994
+      },
+      {
+        "cell_type": "L5/6 near-projecting glutamatergic neuron",
+        "det_rate": 0.4794,
+        "n_pos": 18731
+      },
+      {
+        "cell_type": "astrocyte of the cerebral cortex",
+        "det_rate": 0.453,
+        "n_pos": 86714
+      }
+    ],
+    "top_neural_det": 0.9518,
+    "total_cells": 28967109,
+    "total_rmst_pos": 4984616
+  },
+  "c1": {
+    "brain_median_tpm": 0.706448,
+    "brain_specificity_index": 0.041988630303424375,
+    "corr_rmst_endothelial": -0.037491585128860805,
+    "corr_rmst_hepatocyte": 0.007167605510018515,
+    "liver_tpm": 0.0154251,
+    "rmst_ensembl": "ENSG00000255794",
+    "tau_yanai": 0.9871,
+    "top5_nonbrain_tissues": {
+      "Fallopian Tube": 3.60512,
+      "Pituitary": 27.3471,
+      "Prostate": 6.03005,
+      "Testis": 1.34029,
+      "Thyroid": 87.3359
+    }
+  },
+  "c2": {
+    "fibro_mesench_plus_epithelial_share_overall": 0.8548,
+    "hepatocyte_share_overall": 0.0002,
+    "lineage_npos_overall": {
+      "endothelial": 10827,
+      "epithelial/parenchymal": 133436,
+      "fibroblast/mesenchymal": 59898,
+      "hepatocyte": 47,
+      "immune": 4281,
+      "neural": 113,
+      "other": 17579
+    },
+    "lineage_share_overall": {
+      "endothelial": 0.0479,
+      "epithelial/parenchymal": 0.59,
+      "fibroblast/mesenchymal": 0.2648,
+      "hepatocyte": 0.0002,
+      "immune": 0.0189,
+      "neural": 0.0005,
+      "other": 0.0777
+    },
+    "neural_share_overall": 0.0005,
+    "per_tissue_dominant_lineage": {
+      "heart": "fibroblast/mesenchymal",
+      "kidney": "epithelial/parenchymal",
+      "liver": "epithelial/parenchymal",
+      "lung": "epithelial/parenchymal",
+      "skin of body": "immune",
+      "vasculature": "fibroblast/mesenchymal"
+    },
+    "per_tissue_lineage_share": {
+      "heart": {
+        "endothelial": 0.1145,
+        "epithelial/parenchymal": 0.0645,
+        "fibroblast/mesenchymal": 0.791,
+        "immune": 0.018,
+        "neural": 0.0011,
+        "other": 0.0108
+      },
+      "kidney": {
+        "endothelial": 0.0218,
+        "epithelial/parenchymal": 0.802,
+        "fibroblast/mesenchymal": 0.0246,
+        "immune": 0.0142,
+        "neural": 0.0002,
+        "other": 0.1371
+      },
+      "liver": {
+        "endothelial": 0.0177,
+        "epithelial/parenchymal": 0.703,
+        "fibroblast/mesenchymal": 0.1197,
+        "hepatocyte": 0.0417,
+        "immune": 0.0301,
+        "neural": 0.0,
+        "other": 0.0878
+      },
+      "lung": {
+        "endothelial": 0.0048,
+        "epithelial/parenchymal": 0.918,
+        "fibroblast/mesenchymal": 0.0039,
+        "hepatocyte": 0.0,
+        "immune": 0.0296,
+        "neural": 0.0001,
+        "other": 0.0435
+      },
+      "skin of body": {
+        "endothelial": 0.0941,
+        "epithelial/parenchymal": 0.0118,
+        "fibroblast/mesenchymal": 0.2706,
+        "hepatocyte": 0.0,
+        "immune": 0.4824,
+        "neural": 0.0,
+        "other": 0.1412
+      },
+      "vasculature": {
+        "endothelial": 0.099,
+        "epithelial/parenchymal": 0.0,
+        "fibroblast/mesenchymal": 0.7645,
+        "immune": 0.1331,
+        "other": 0.0034
+      }
+    },
+    "tissue_panel": [
+      "heart",
+      "kidney",
+      "liver",
+      "lung",
+      "skin of body",
+      "vasculature"
+    ]
+  },
+  "c3": {
+    "decomposition": {
+      "endothelial": {
+        "bulk_a": 0.013716,
+        "bulk_b": 0.012543,
+        "comp_term": 0.000315,
+        "delta_bulk": -0.001174,
+        "frac_share": 0.144536,
+        "intr_term": -0.001489
+      },
+      "epithelial/parenchymal": {
+        "bulk_a": 0.005809,
+        "bulk_b": 0.004545,
+        "comp_term": 0.003356,
+        "delta_bulk": -0.001264,
+        "frac_share": 0.155627,
+        "intr_term": -0.00462
+      },
+      "fibroblast/mesenchymal": {
+        "bulk_a": 0.124504,
+        "bulk_b": 0.122847,
+        "comp_term": -0.040923,
+        "delta_bulk": -0.001658,
+        "frac_share": 0.204163,
+        "intr_term": 0.039265
+      },
+      "immune": {
+        "bulk_a": 0.001366,
+        "bulk_b": 0.003722,
+        "comp_term": 0.000967,
+        "delta_bulk": 0.002356,
+        "frac_share": 0.290189,
+        "intr_term": 0.001389
+      },
+      "neural": {
+        "bulk_a": 0.000117,
+        "bulk_b": 0.000187,
+        "comp_term": 2.6e-05,
+        "delta_bulk": 7.1e-05,
+        "frac_share": 0.0087,
+        "intr_term": 4.5e-05
+      },
+      "other": {
+        "bulk_a": 0.002564,
+        "bulk_b": 0.000966,
+        "comp_term": -0.000681,
+        "delta_bulk": -0.001598,
+        "frac_share": 0.196785,
+        "intr_term": -0.000917
+      }
+    },
+    "fibroblast_comp_term": -0.04092284927619596,
+    "fibroblast_delta_bulk": -0.0016576777385212266,
+    "fibroblast_expr_disease": 0.5539780952544203,
+    "fibroblast_expr_healthy": 0.4054748356846908,
+    "fibroblast_frac_disease": 0.221753851866903,
+    "fibroblast_frac_healthy": 0.3070583998162031,
+    "fibroblast_intr_term": 0.039265171537674726,
+    "fibroblast_pct_change_per_cell": 0.3662,
+    "fibroblast_pseudobulk_share_healthy": 0.8408176310556786,
+    "leading_lineage_by_abs_contribution": "immune",
+    "total_bulk_healthy": 0.1480754560947526,
+    "total_delta_bulk": -0.003265800371349553
+  },
+  "c3b": {
+    "carrier_share_umi1": {
+      "endothelial": 0.11450733109192116,
+      "epithelial/parenchymal": 0.06448012723036788,
+      "fibroblast/mesenchymal": 0.790990639081486,
+      "immune": 0.018038252814553367,
+      "neural": 0.0011439572550606158,
+      "other": 0.010839692526610958
+    },
+    "carrier_share_umi2": {
+      "endothelial": 0.05835665810360032,
+      "epithelial/parenchymal": 0.021049806372455043,
+      "fibroblast/mesenchymal": 0.9098577508531115,
+      "immune": 0.004064261339672559,
+      "neural": 0.0007668417622023696,
+      "other": 0.005904681568958245
+    },
+    "fibroblast_bootstrap": {
+      "ci_excludes_zero": false,
+      "ci_high": 0.8605102330446237,
+      "ci_low": -0.49354248195886613,
+      "mannwhitney_p": 0.0,
+      "n_boot_used": 1000,
+      "n_datasets": 19,
+      "observed_diff": 0.14850327372550964
+    },
+    "fibroblast_by_suspension": {
+      "cell": {
+        "mean_cp10k_disease": 0.012618145905435085,
+        "mean_cp10k_healthy": 0.04573051258921623,
+        "pct_change": -0.7240760326385498
+      },
+      "nucleus": {
+        "mean_cp10k_disease": 0.5687627196311951,
+        "mean_cp10k_healthy": 0.45293256640434265,
+        "pct_change": 0.2557337284088135
+      }
+    },
+    "single_study": {
+      "all_le_zero": true,
+      "datasets": [
+        {
+          "dataset_id": "65badd7a-9262-4fd1-9ce2-eb5dc0ca8039",
+          "expr_disease": 0.0,
+          "expr_healthy": 0.0,
+          "n_disease": 105877,
+          "n_healthy": 12512,
+          "pct_change": null,
+          "suspension": "nucleus"
+        },
+        {
+          "dataset_id": "f1606894-59df-4794-a37f-baa7c6fb6de1",
+          "expr_disease": 1.4621,
+          "expr_healthy": 1.5042,
+          "n_disease": 51090,
+          "n_healthy": 61595,
+          "pct_change": -0.028,
+          "suspension": "nucleus"
+        },
+        {
+          "dataset_id": "1c739a3e-c3f5-49d5-98e0-73975e751201",
+          "expr_disease": 0.5666,
+          "expr_healthy": 1.2194,
+          "n_disease": 49265,
+          "n_healthy": 12532,
+          "pct_change": -0.5354,
+          "suspension": "nucleus"
+        },
+        {
+          "dataset_id": "8f4f8502-9170-4ac2-9707-3b6985ebfe5f",
+          "expr_disease": 1.5372,
+          "expr_healthy": 1.9888,
+          "n_disease": 24441,
+          "n_healthy": 51986,
+          "pct_change": -0.2271,
+          "suspension": "nucleus"
+        },
+        {
+          "dataset_id": "87a06a2a-16c6-42f7-af1b-529fad431051",
+          "expr_disease": 0.08,
+          "expr_healthy": 0.085,
+          "n_disease": 1062,
+          "n_healthy": 1477,
+          "pct_change": -0.0588,
+          "suspension": "cell"
+        }
+      ],
+      "n_qualifying": 5,
+      "pct_change_max": -0.028,
+      "pct_change_min": -0.5354,
+      "representative": {
+        "dataset_id": "f1606894-59df-4794-a37f-baa7c6fb6de1",
+        "expr_disease": 1.4621,
+        "expr_healthy": 1.5042,
+        "n_disease": 51090,
+        "n_healthy": 61595,
+        "pct_change": -0.028,
+        "suspension": "nucleus"
+      }
+    },
+    "subtype_dcm": {
+      "fibroblast_comp": -0.02890342185288029,
+      "fibroblast_expr_disease": 0.0,
+      "fibroblast_expr_healthy": 0.40547481179237366,
+      "fibroblast_intr": -0.0956010250218621,
+      "fibroblast_n_disease": 79381,
+      "fibroblast_npos_disease": 0,
+      "fibroblast_pct_change": -1.0,
+      "leading_lineage_abs": "fibroblast/mesenchymal",
+      "n_disease": 482581,
+      "n_healthy": 1963037
+    },
+    "subtype_mi": {
+      "fibroblast_comp": 0.01259267758721982,
+      "fibroblast_expr_disease": 0.5480403900146484,
+      "fibroblast_expr_healthy": 0.40547481179237366,
+      "fibroblast_intr": 0.04565876250833793,
+      "fibroblast_n_disease": 62722,
+      "fibroblast_npos_disease": 5199,
+      "fibroblast_pct_change": 0.3516015645757955,
+      "leading_lineage_abs": "fibroblast/mesenchymal",
+      "n_disease": 188088,
+      "n_healthy": 1963037
+    }
+  },
+  "c4": {
+    "distinct_top_lineages": [
+      "epithelial/parenchymal",
+      "fibroblast/mesenchymal"
+    ],
+    "is_tissue_dependent": true,
+    "per_tissue_top_celltype": {
+      "heart": {
+        "cell_type": "fibroblast",
+        "det_rate": 0.1080287963667668,
+        "lineage": "fibroblast/mesenchymal",
+        "n_pos": 43292
+      },
+      "kidney": {
+        "cell_type": "epithelial cell of proximal tubule",
+        "det_rate": 0.2467305941148556,
+        "lineage": "epithelial/parenchymal",
+        "n_pos": 57713
+      },
+      "liver": {
+        "cell_type": "epithelial cell",
+        "det_rate": 0.0150746554364471,
+        "lineage": "epithelial/parenchymal",
+        "n_pos": 630
+      },
+      "lung": {
+        "cell_type": "pulmonary alveolar type 2 cell",
+        "det_rate": 0.0768544166726249,
+        "lineage": "epithelial/parenchymal",
+        "n_pos": 33322
+      },
+      "skin of body": {
+        "cell_type": "fibroblast",
+        "det_rate": 0.0001235706989158,
+        "lineage": "fibroblast/mesenchymal",
+        "low_confidence": true,
+        "n_pos": 15
+      },
+      "vasculature": {
+        "cell_type": "fibroblast",
+        "det_rate": 0.0040843118663846,
+        "lineage": "fibroblast/mesenchymal",
+        "n_pos": 168
+      }
+    },
+    "per_tissue_top_lineage": {
+      "heart": "fibroblast/mesenchymal",
+      "kidney": "epithelial/parenchymal",
+      "liver": "epithelial/parenchymal",
+      "lung": "epithelial/parenchymal",
+      "skin of body": "fibroblast/mesenchymal",
+      "vasculature": "fibroblast/mesenchymal"
+    }
+  },
+  "c5": {
+    "contrast": {
+      "kcnq1ot1_broader": true,
+      "kcnq1ot1_mean_n_lineages_detected": 6.166666666666667,
+      "kcnq1ot1_mean_overall_det": 0.20606666666666665,
+      "rmst_mean_n_lineages_detected": 0.5,
+      "rmst_mean_overall_det": 0.01755
+    },
+    "kcnq1ot1_breadth": {
+      "mean_n_lineages_detected": 6.166666666666667,
+      "mean_overall_det": 0.20606666666666665,
+      "per_tissue_n_lineages_detected": {
+        "heart": 6,
+        "kidney": 6,
+        "liver": 7,
+        "lung": 7,
+        "skin of body": 6,
+        "vasculature": 5
+      },
+      "per_tissue_overall_det": {
+        "heart": 0.2193,
+        "kidney": 0.2389,
+        "liver": 0.2403,
+        "lung": 0.164,
+        "skin of body": 0.2037,
+        "vasculature": 0.1702
+      },
+      "per_tissue_top_lineage_share": {
+        "heart": 0.2656,
+        "kidney": 0.5443,
+        "liver": 0.4349,
+        "lung": 0.3905,
+        "skin of body": 0.5619,
+        "vasculature": 0.4525
+      }
+    },
+    "rmst_breadth": {
+      "mean_n_lineages_detected": 0.5,
+      "mean_overall_det": 0.01755,
+      "per_tissue_n_lineages_detected": {
+        "heart": 1,
+        "kidney": 2,
+        "liver": 0,
+        "lung": 0,
+        "skin of body": 0,
+        "vasculature": 0
+      },
+      "per_tissue_overall_det": {
+        "heart": 0.0231,
+        "kidney": 0.0732,
+        "liver": 0.0007,
+        "lung": 0.0074,
+        "skin of body": 0.0001,
+        "vasculature": 0.0008
+      },
+      "per_tissue_top_lineage_share": {
+        "heart": 0.791,
+        "kidney": 0.802,
+        "liver": 0.703,
+        "lung": 0.918,
+        "skin of body": 0.4824,
+        "vasculature": 0.7645
+      }
+    }
+  },
+  "c6": {
+    "bulk_and_singlecell_agree_liver_low": true,
+    "fibroblast_share_excl_other": 0.8556311522111977,
+    "gtex_liver_tpm": 0.0154251,
+    "liver_cautionary": {
+      "diseased_nuclei_npos": 0,
+      "diseased_nuclei_ntotal": 411742,
+      "snrna_rescues_detection": false,
+      "strata": {
+        "nucleus_disease": {
+          "det_rate": 0.0,
+          "n_pos": 0,
+          "n_total": 411742
+        },
+        "nucleus_normal": {
+          "det_rate": 0.0009794804351534,
+          "n_pos": 178,
+          "n_total": 181729
+        },
+        "suspension=cell": {
+          "det_rate": 0.0009206612867743,
+          "n_pos": 950,
+          "n_total": 1031867
+        },
+        "suspension=nucleus": {
+          "det_rate": 0.000299930409405,
+          "n_pos": 178,
+          "n_total": 593471
+        }
+      },
+      "unattributable_in_diseased_liver": true
+    },
+    "singlecell_liver_det_cell": 0.0009206612867743
+  },
+  "c6b": {
+    "nuclear_controls": {
+      "MALAT1": {
+        "diseased_nuclei_frac": 0.88,
+        "diseased_nuclei_pos": 362324,
+        "diseased_nuclei_total": 411742,
+        "liver_pos": 1420698,
+        "liver_pos_frac": 0.8741,
+        "liver_total": 1625338
+      },
+      "NEAT1": {
+        "diseased_nuclei_frac": 0.907,
+        "diseased_nuclei_pos": 373451,
+        "diseased_nuclei_total": 411742,
+        "liver_pos": 1256382,
+        "liver_pos_frac": 0.773,
+        "liver_total": 1625338
+      },
+      "RMST": {
+        "diseased_nuclei_frac": 0.0,
+        "diseased_nuclei_pos": 0,
+        "diseased_nuclei_total": 411742,
+        "liver_pos": 1128,
+        "liver_pos_frac": 0.0007,
+        "liver_total": 1625338
+      }
+    },
+    "rmst_liver_umi2_count": 136
+  },
+  "mouse_brain": {
+    "detected": true,
+    "gene": "ENSMUSG00000112117",
+    "max_neural_subtype_det": 0.4163,
+    "overall_det": 0.1769,
+    "provenance": "foreground Census run b1itfrqbh; Census stable 2025-11-08; reproducer rmstcoo/build_mouse_controls.py store_mouse_brain()",
+    "top_neural_celltypes": [
+      {
+        "cell_type": "neuron",
+        "det_rate": 0.4163,
+        "n_pos": 106081,
+        "n_total": 254840
+      },
+      {
+        "cell_type": "glutamatergic neuron",
+        "det_rate": 0.3686,
+        "n_pos": 146513,
+        "n_total": 397512
+      },
+      {
+        "cell_type": "L6b glutamatergic cortical neuron",
+        "det_rate": 0.3657,
+        "n_pos": 13884,
+        "n_total": 37962
+      },
+      {
+        "cell_type": "GABAergic neuron",
+        "det_rate": 0.359,
+        "n_pos": 49107,
+        "n_total": 136771
+      },
+      {
+        "cell_type": "astrocyte",
+        "det_rate": 0.3835,
+        "n_pos": 45935,
+        "n_total": 119793
+      },
+      {
+        "cell_type": "L4/5 intratelencephalic projecting glutamatergic neuron (M1)",
+        "det_rate": 0.3002,
+        "n_pos": 104214,
+        "n_total": 347109
+      }
+    ],
+    "total_cells": 3600251,
+    "total_pos": 636793
+  },
+  "mouse_liver": {
+    "endothelial_pos": 0,
+    "gene": "ENSMUSG00000112117",
+    "overall_det": 0.000114,
+    "positive_celltypes": [
+      "hepatocyte",
+      "CD4-positive, alpha-beta T cell"
+    ],
+    "stellate_pos": 0,
+    "total_cells": 26354,
+    "total_pos": 3
+  }
+}

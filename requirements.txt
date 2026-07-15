@@ -1,0 +1,13 @@
+# Python 3.12 required (cellxgene-census / tiledbsoma have no 3.13 wheels as of 2026-06).
+# Local Phase-0 env: python3.12 -m venv .venv312 && .venv312/bin/pip install -r requirements.txt
+cellxgene-census
+scanpy
+anndata
+pandas
+numpy
+scipy
+statsmodels
+matplotlib
+seaborn
+pyarrow
+pytest
